@@ -7,8 +7,8 @@ help:
 	@echo "  make status     查看容器运行状态"
 	@echo "  make logs     实时查看所有日志"
 	@echo "  make logs-back  实时查看后端日志"
-	@echo "  make dev-frontend-local  启动本地前端项目"
-	@echo "  make dev-backend-local  启动本地后端项目"
+	@echo "  make dev-frontend  启动前端项目"
+	@echo "  make dev-backend  启动后端项目"
 
 up:
 	docker compose up -d
@@ -27,7 +27,7 @@ logs:
 	docker compose logs -f
 logs-back:
 	docker compose logs -f backend
-dev-frontend-local:
+dev-frontend:
 	pnpm dev:web
-dev-backend-local:
+dev-backend:
 	pnpm dev:server
