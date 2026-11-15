@@ -7,3 +7,5 @@
 /vendor
 /src/routeTree.gen.ts
 .tanstack/
+
+node_modules

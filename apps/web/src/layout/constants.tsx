@@ -23,7 +23,8 @@ export const MENU_LIST: MenuProps['items'] = [
             { key: '/log/errorLog', label: '错误日志', icon: <UserOutlined /> },
         ],
     },
-    { key: '/task', label: '任务中心', icon: <UserOutlined /> },
-    { key: '/setting', label: '系统管理', icon: <UserOutlined /> },
+    // { key: '/task', label: '任务中心', icon: <UserOutlined /> },
+    // { key: '/setting', label: '系统管理', icon: <UserOutlined /> },
     { key: '/uploadFile', label: '大文件上传', icon: <UserOutlined /> },
+    { key: "/testDemo", label: "测试 Demo", icon: <UserOutlined /> },
 ]
