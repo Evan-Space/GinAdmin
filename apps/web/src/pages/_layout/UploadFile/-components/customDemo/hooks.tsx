@@ -162,11 +162,11 @@ export const useCustomUploadFile = () => {
      * */
     const handleFileChange = async (file: File | undefined) => {
         if (!file) return // 如果文件不存在，则返回
-        abortRef.current?.abort()
-        fileRef.current = file
-        pausedRef.current = false
-        setOnProgress(0)
-        setStatus('hashing')
+        abortRef.current?.abort() // 如果之前有任务没有中断，先中断之前的上传任务
+        fileRef.current = file // 更新文件引用
+        pausedRef.current = false // 设置默认暂停状态为 false
+        setOnProgress(0) // 设置默认上传进度为 0
+        setStatus('hashing') // 设置默认状态为正在计算哈希中
 
         /**
          * 计算文件的 SHA-256 的十六进制字符串
